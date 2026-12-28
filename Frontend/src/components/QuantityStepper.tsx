@@ -1,16 +1,22 @@
 import incrementItem from '../../assets/images/icon-increment-quantity.svg'
 import decrementItem from '../../assets/images/icon-decrement-quantity.svg'
+import AddToCartImage from '../../assets/images/icon-add-to-cart.svg'
 
 interface QuantityItemsProps {
-  quantityItems: number
+  isInCart: boolean
 }
 
-export const QuantityStepper = ({quantityItems}: QuantityItemsProps) => {
-  return (
-    <div className='rounded-3xl bg-red p-4'>
+export const QuantityStepper = ({ isInCart }: QuantityItemsProps) => {
+  return isInCart ? (
+    <button className='bg-red rounded-4xl w-6/10 h-12 flex items-center justify-center gap-2 absolute bottom-24 inset-x-0 mx-auto'>
       <img src={decrementItem} alt="Decrement item" />
-      {quantityItems}
+      {0}
       <img src={incrementItem} alt="Increment item" />
-    </div>
+    </button>
+  ) : (
+    <button className='bg-white border border-rose-900 rounded-4xl w-6/10 h-12 flex items-center justify-center gap-2 absolute bottom-24 inset-x-0 mx-auto'>
+      <img src={AddToCartImage} alt="Add to Cart image" />
+      <p className='font-semibold text-rose-900 text-center'>Add to Cart</p>
+    </button>
   )
 }

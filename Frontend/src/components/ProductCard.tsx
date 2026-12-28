@@ -8,13 +8,13 @@ interface CardProps {
 
 export default function ProductCard({ product, isInCart }: CardProps) {
   return (
-    <article className="flex flex-col w-80 relative">
+    <article className="flex flex-col w-full relative">
       <img
         src={product.image.desktop}
         alt={product.name}
         className="rounded-lg mb-6"
       />
-      
+
       <QuantityStepper isInCart={isInCart} />
 
       <p className="mt-4 text-rose-400 font-normal">{product.category}</p>

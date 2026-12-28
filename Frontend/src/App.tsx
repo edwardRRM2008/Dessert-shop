@@ -13,7 +13,7 @@ export const App = () => {
       <main className='flex flex-col min-w-0 xl:flex-1'>
         <Header />
 
-        <div className='grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 mb-24 gap-7'>
+        <div className='grid grid-cols-1 md:grid-cols-3 xl:grid-cols-3 mb-24 gap-7'>
           {data.map((product) => (
             <ProductCard
               key={product.name}

@@ -8,15 +8,15 @@ interface QuantityItemsProps {
 
 export const QuantityStepper = ({ isInCart }: QuantityItemsProps) => {
   return isInCart ? (
-    <button className='bg-red rounded-4xl w-6/10 h-12 flex items-center justify-center gap-2 absolute bottom-24 inset-x-0 mx-auto'>
+    <button className='bg-red rounded-4xl w-6/10 h-12 flex items-center justify-center gap-2 absolute bottom-24 inset-x-0 mx-auto cursor-pointer hover:text-red hover:border-red'>
       <img src={decrementItem} alt="Decrement item" />
       {0}
       <img src={incrementItem} alt="Increment item" />
     </button>
   ) : (
-    <button className='bg-white border border-rose-900 rounded-4xl w-6/10 h-12 flex items-center justify-center gap-2 absolute bottom-24 inset-x-0 mx-auto'>
+    <button className='bg-white border border-rose-900 rounded-4xl w-6/10 h-12 flex items-center justify-center gap-2 absolute bottom-24 inset-x-0 mx-auto  cursor-pointer group hover:border-red'>
       <img src={AddToCartImage} alt="Add to Cart image" />
-      <p className='font-semibold text-rose-900 text-center'>Add to Cart</p>
+      <p className='font-semibold text-rose-900 text-center group-hover:text-red'>Add to Cart</p>
     </button>
   )
 }

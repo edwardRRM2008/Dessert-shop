@@ -6,7 +6,7 @@ import CardDrawer from './components/CardDrawer';
 
 export const App = () => {
   return (
-    <div className='mx-auto flex flex-col xl:flex-row xl:items-start gap-1 mt-24 w-9/10'>
+    <div className='mx-auto flex flex-col xl:flex-row xl:items-start gap-8 mt-24 w-9/10'>
       <main className='flex flex-col min-w-0 xl:flex-1'>
         <Header />
 
@@ -19,6 +19,7 @@ export const App = () => {
             />
           ))}
         </div>
+
       </main>
 
       <CardDrawer quantity={0} />

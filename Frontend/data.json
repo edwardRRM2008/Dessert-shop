@@ -10,6 +10,8 @@
        "category": "Waffle",
        "price": 6.50
     },
+
+    
     {
         "image": {
             "thumbnail": "./assets/images/image-creme-brulee-thumbnail.jpg",
@@ -21,6 +23,8 @@
         "category": "Crème Brûlée",
         "price": 7.00
      },
+
+
      {
         "image": {
             "thumbnail": "./assets/images/image-macaron-thumbnail.jpg",
@@ -32,6 +36,8 @@
         "category": "Macaron",
         "price": 8.00
      },
+
+
      {
         "image": {
             "thumbnail": "./assets/images/image-tiramisu-thumbnail.jpg",
@@ -43,6 +49,8 @@
         "category": "Tiramisu",
         "price": 5.50
      },
+
+
      {
         "image": {
             "thumbnail": "./assets/images/image-baklava-thumbnail.jpg",
@@ -54,6 +62,8 @@
         "category": "Baklava",
         "price": 4.00
      },
+
+
      {
         "image": {
             "thumbnail": "./assets/images/image-meringue-thumbnail.jpg",
@@ -65,6 +75,8 @@
         "category": "Pie",
         "price": 5.00
      },
+
+
      {
         "image": {
             "thumbnail": "./assets/images/image-cake-thumbnail.jpg",
@@ -76,6 +88,8 @@
         "category": "Cake",
         "price": 4.50
      },
+
+     
      {
         "image": {
             "thumbnail": "./assets/images/image-brownie-thumbnail.jpg",
@@ -87,6 +101,8 @@
         "category": "Brownie",
         "price": 4.50
      },
+
+
      {
         "image": {
             "thumbnail": "./assets/images/image-panna-cotta-thumbnail.jpg",

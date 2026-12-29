@@ -10,6 +10,7 @@ export default function ProductCard({ product, isInCart }: CardProps) {
   return (
     <article className="flex flex-col w-full relative">
       
+    {/* The <picture> tag automatically replaces the image file based on the width of the user's screen */}
     <picture className='block'>
       <source media='(min-width: 1280px)' srcSet={product.image.desktop} />
       <source media='(min-width: 768px)' srcSet={product.image.tablet} />

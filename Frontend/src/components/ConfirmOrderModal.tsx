@@ -78,6 +78,7 @@ export const ConfirmOrderModal = ({ onClose }: ConfirmOrderModalProps) => {
 
       </section>
 
+      {/* This button adds the onClose property to onClick to disable the modal confirmation. */}
       <button
         type='button'
         className='bg-red text-white rounded-4xl p-4 mt-4 cursor-pointer'

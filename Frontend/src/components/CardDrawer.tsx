@@ -19,6 +19,8 @@ export default function CardDrawer({ quantity }: CardDrawerProp) {
             ? 
             <>
             <ul className='mt-6'>
+
+              {/* First product invented */}
               <li className='flex justify-between mt-2 items-center border-b border-rose-100 pb-4'>
                 <section className='flex flex-col gap-2'>
 
@@ -37,6 +39,7 @@ export default function CardDrawer({ quantity }: CardDrawerProp) {
 
               </li>
 
+              {/* Second product invented */}
               <li className='flex justify-between items-center mt-4 border-b border-rose-100 pb-4'>
                 <section className='flex flex-col gap-2'>
 
@@ -66,6 +69,7 @@ export default function CardDrawer({ quantity }: CardDrawerProp) {
               <p>This is a <span className='font-semibold'>carbon-neutral</span> delivery</p>
             </div>
 
+            {/* This button apply a function passed as a prop that disables the confirmation modal window */}
             <button onClick={() => setOpenModal(!openModal)} className='bg-red rounded-4xl py-5 text-white text-xl mt-8 cursor-pointer hover:brightness-90'>
               Confirm Order
             </button>
@@ -73,6 +77,7 @@ export default function CardDrawer({ quantity }: CardDrawerProp) {
             </>
             :
             <>
+              {/* It's message indicating that no products have been added to the cart */}
               <img src={CartEmpty} className='size-40 m-auto mt-6' />
               <p className='text-center text-rose-500 font-semibold'>Your added items appear here</p>
             </>

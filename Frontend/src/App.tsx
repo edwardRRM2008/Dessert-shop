@@ -3,14 +3,14 @@ import ProductCard from './components/ProductCard';
 import Header from './components/Header';
 import CardDrawer from './components/CardDrawer';
 
-
 export const App = () => {
+  
   return (
     <div className='mx-auto flex flex-col xl:flex-row xl:items-start gap-8 mt-24 w-9/10'>
       <main className='flex flex-col min-w-0 xl:flex-1'>
         <Header />
 
-        <div className='grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 mb-24 gap-7'>
+        <div className='grid grid-cols-1 md:grid-cols-3 xl:grid-cols-3 mb-24 gap-7'>
           {data.map((product) => (
             <ProductCard
               key={product.name}
@@ -22,7 +22,8 @@ export const App = () => {
 
       </main>
 
-      <CardDrawer quantity={0} />
+      <CardDrawer quantity={5} />
+
     </div>
   )
 }

@@ -16,7 +16,7 @@ export const App = () => {
             <ProductCard
               key={product.name}
               product={product}
-              isInCart={false}
+              isInCart={true}
             />
           ))}
         </div>

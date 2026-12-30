@@ -1,8 +1,8 @@
-import type { Product } from '../ProductType'
+import type { ProductType } from '../types/ProductType'
 import { QuantityStepper } from './QuantityStepper'
 
 interface CardProps {
-  product: Product
+  product: ProductType
   isInCart: boolean
 }
 

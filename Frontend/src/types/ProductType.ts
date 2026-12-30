@@ -1,4 +1,6 @@
-export interface Product {
+
+export interface ProductType {
+  id: number
   image: {
     thumbnail: string
     mobile: string

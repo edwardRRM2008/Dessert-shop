@@ -1,7 +1,8 @@
-import data from '../data.json';
 import ProductCard from './components/ProductCard';
+import data from '../data.json'
 import Header from './components/Header';
 import CardDrawer from './components/CardDrawer';
+import { Routes } from 'react-router'
 
 export const App = () => {
   
@@ -12,11 +13,11 @@ export const App = () => {
 
         {/* List rendering of products */}
         <div className='grid grid-cols-1 md:grid-cols-3 xl:grid-cols-3 mb-24 gap-7'>
-          {data.map((product) => (
+          {data.desserts.map((product) => (
             <ProductCard
               key={product.name}
               product={product}
-              isInCart={true}
+              isInCart={false}
             />
           ))}
         </div>

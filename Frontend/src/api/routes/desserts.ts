@@ -5,19 +5,19 @@ const api = axios.create({
     baseURL: "http://localhost:3000",
 })
 
-// GET: todos los postres
+// GET: All the deserts
 export async function fetchDesserts(): Promise<ProductType[]> {
   const res = await api.get<ProductType[]>("/desserts");
   return res.data;
 }
 
-// GET: un postre por id
+// GET: A dessert per ID
 export async function fetchDessertById(id: number): Promise<ProductType> {
   const res = await api.get<ProductType>(`/desserts/${id}`);
   return res.data;
 }
 
-// POST: crear un postre nuevo, sin id (json-server lo asigna)
+// POST: Create a new dessert, without an ID (json-server assigns it)
 export async function createDessert(
   dessert: Omit<ProductType, "id">
 ): Promise<ProductType> {
@@ -25,13 +25,13 @@ export async function createDessert(
   return res.data;
 }
 
-// PUT: actualizar un postre enviando el objeto completo
+// PUT: Update the dessert, sending the complete object
 export async function updateDessert(dessert: ProductType): Promise<ProductType> {
   const res = await api.put<ProductType>(`/desserts/${dessert.id}`, dessert);
   return res.data;
 }
 
-// DELETE: borrar un postre por id
+// DELETE: Delete a dessert per ID
 export async function deleteDessert(id: number): Promise<void> {
   await api.delete(`/desserts/${id}`);
 }

@@ -63,6 +63,7 @@ Requerimientos
 \- Axios  
 \- TanStack Query  
 \- Query key \['products'\]  
+
 \- Implementar:  
 \- Skeletons durante la carga  
 \- Delay artificial aproximado de 1.2 segundos  

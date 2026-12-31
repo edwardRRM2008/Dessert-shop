@@ -57,7 +57,8 @@ Evaluación
 **Nivel 2 — Intermedio**  
 Objetivo  
 Reemplazar los datos estáticos por datos reales de la API local y agregar navegación.  
-Requerimientos  
+
+Requerimientos 
 \- Mantener todo lo realizado en el Nivel 1.  
 \- Consumir GET /products utilizando:  
 \- Axios  

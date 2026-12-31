@@ -8,7 +8,7 @@ interface CardProps {
 
 export default function ProductCard({ product, isInCart }: CardProps) {
   return (
-    <article className="flex flex-col w-full relative">
+    <article className="flex flex-col w-full relative animate-fade-in">
       
     {/* The <picture> tag automatically replaces the image file based on the width of the user's screen */}
     <picture className='block'>

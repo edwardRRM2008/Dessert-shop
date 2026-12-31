@@ -12,7 +12,7 @@ export default function CardDrawer({ quantity }: CardDrawerProp) {
   const [openModal, setOpenModal] = useState<boolean>(false);
 
   return (
-  <aside className="w-full xl:w-[clamp(16rem,27vw,32rem)] p-8 bg-white rounded-2xl flex flex-col mb-8">
+  <aside className="w-full xl:w-[clamp(16rem,27vw,32rem)] p-8 bg-white rounded-2xl flex flex-col mb-8 animate-fade-in">
     <h2 className="text-3xl text-red font-bold">Your cart ({quantity})</h2>
         {
           quantity 

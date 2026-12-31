@@ -7,6 +7,7 @@ const api = axios.create({
 
 // GET: All the deserts
 export async function fetchDesserts(): Promise<ProductType[]> {
+  // Here I create a delay of 1.2 seconds
   await new Promise((resolve) => setTimeout(resolve, 1200));
   const res = await api.get<ProductType[]>("/desserts");
   return res.data;

@@ -17,7 +17,7 @@ export default function Home() {
       <main className='flex flex-col min-w-0 xl:flex-1'>
         {
         isError ? (
-            <p>Error: {error.message}</p>
+            <p className='text-2xl text-red font-bold'>Error: {error.message}</p>
         ) : ( isPending ? (
             <div className='bg-rose-300 w-1/2 h-16 rounded-2xl mb-8 animate-pulse'></div>
           ) : (
@@ -31,7 +31,7 @@ export default function Home() {
         <div className='grid grid-cols-1 md:grid-cols-3 xl:grid-cols-3 mb-24 gap-7'>
 
           {isError ? (
-            <p className='text-3xl text-red font-bold text-center'>❌ Error: {error.message}</p>
+            <p className='text-2xl text-red font-bold'>Error: {error.message}</p>
           ) : ( isPending ? (
               Array.from({ length: 9 }).map((_, i) => (
               <div key={i} className="animate-pulse rounded-xl bg-rose-300 h-96 w-full flex flex-col p-8 justify-between" >
@@ -62,14 +62,13 @@ export default function Home() {
 
       {
         isError ? (
-          <p>Error: {error.message}</p>
+          <p className='text-2xl text-red font-bold'>Error: {error.message}</p>
         ) : (
           isPending ? (
             <div className='w-full xl:w-[clamp(16rem,27vw,32rem)] p-8 bg-rose-300 rounded-2xl flex flex-col mb-8 gap-8 animate-pulse'>
               <div className='bg-rose-400 animate-pulse rounded-2xl w-1/2 h-16'></div>
 
               <div className='bg-rose-400 animate-pulse rounded-2xl w-full h-48 flex justify-center items-center'>
-                <div className='bg-rose-500 rounded-3xl animate-pulse w-1/2 h-28'></div>
               </div>
 
               <div className='bg-rose-400 animate-pulse rounded-4xl w-full h-16'></div>
